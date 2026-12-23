@@ -1,0 +1,8 @@
+node_modules/
+dist/
+artifacts/raw-video/
+artifacts/soundtrack.wav
+artifacts/video-only.mp4
+.DS_Store
+artifacts/*.mp4
+artifacts/audio-events.json
